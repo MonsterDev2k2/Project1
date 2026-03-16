@@ -1,0 +1,20 @@
+<?php
+// Viết ứng dụng tính pt bậc 2:  Ax^2 + Bx + C = 0
+echo "Nhập vào giá trị A: ";
+$a = (int)fgets(STDIN);
+echo "Nhập vào giá trị B: ";
+$b = (int)fgets(STDIN);
+echo "Nhập vào giá trị C: ";
+$c = (int)fgets(STDIN);
+$d = $b*$b - 4*$a*$c;
+if ($d < 0) {
+    echo "Phương trình vô nghiệm!";
+}
+else if ($d == 0) {
+    echo "Phương trình có 1 nghiệm x = " . (-$b/(2*$a));
+}
+else {
+    echo "Phương trình có 2 nghiệm:\n" . "x = " . ((-$b+sqrt($d))/(2*$a));
+    echo "\n" . "x = " . ((-$b-sqrt($d))/(2*$a));
+}
+?>

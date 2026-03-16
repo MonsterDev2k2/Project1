@@ -1,0 +1,1 @@
+dùng '.' để nối chuỗi và số khi echo.

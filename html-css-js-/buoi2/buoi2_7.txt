@@ -1,0 +1,27 @@
+<?php
+// Viết ứng dụng tìm SLN và SNN trong 5 số A,B,C,D,E
+echo "Nhập vào giá trị A: ";
+$a = (int)fgets(STDIN);
+echo "Nhập vào giá trị B: ";
+$b = (int)fgets(STDIN);
+echo "Nhập vào giá trị C: ";
+$c = (int)fgets(STDIN);
+echo "Nhập vào giá trị D: ";
+$d = (int)fgets(STDIN);
+echo "Nhập vào giá trị E: ";
+$e = (int)fgets(STDIN);
+$max = $a;
+$min = $a;
+if ($b > $max) { $max = $b; }
+if ($c > $max) { $max = $c; }
+if ($d > $max) { $max = $d; }
+if ($e > $max) { $max = $e; }
+
+if ($b < $min) { $min = $b; }
+if ($c < $min) { $min = $c; }
+if ($d < $min) { $min = $d; }
+if ($e < $min) { $min = $e; }
+
+echo "Số lớn nhất trong 5 số đã cho là: " . $max . "\n";
+echo "Số nhỏ nhất trong 5 số đã cho là: " . $min;
+?>

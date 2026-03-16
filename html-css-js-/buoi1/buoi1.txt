@@ -1,0 +1,31 @@
+<?php 
+const PI = 3.14;
+$songuyen = 10;
+$chuoi = "Đây là 1 chuỗi";
+echo $songuyen + 3;
+echo "<br>";
+echo 1234;
+echo "<br>";
+echo $chuoi;
+echo "<br>";
+// gettype để kiểm tra kiểu dữ liệu của biến
+echo gettype(PI);
+echo "<br>";
+var_dump(PI);
+// isset để kiểm tra sự tồn tại của biến
+echo isset($chuoi);
+// quy tắc đặt tên biến
+// Biến phải là 1 từ có nghĩa
+// Biến được đặt tên theo quy tắc camelCase
+// Biên ko được bắt đầu bằng số hoặc ký tự đặc biệt trừ dấu '_'
+// Tên biến ko chứa dấu cách
+echo "<br>";
+$songuyen = 10;
+if ($songuyen > 0) {
+    echo $songuyen . " là số nguyên dương";
+}
+else {
+    echo "Đây là số nguyên âm";
+}
+
+?>

@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+#section-header-1{
+    background-color: #292929;
+    font-size: 10px;
+    color: #fdfdfd;
+    height: 30px;
+    line-height: 30px;
+}
+#section-header-1 a{
+    text-decoration: none;
+    color: #fdfdfd;
+}
+#section-header-2 img{
+    width: 170px;
+    height: auto;
+}
+#section-header-2 li{
+    margin: 0 30px;
+}
+#section-header-2 a{
+    color: #2a2a2a;
+    font-weight: 500;
+    font-size: 13px;
+}
+#section-header-2 a:hover{
+    color: #d3995f;
+}
+#section-header-2{
+    height: 110px;
+    line-height: 90px;
+}
+#section-main-1 h1{
+    font-size: 50px;
+    color: #d3995f;
+    font-weight: 600;
+    margin-top: 70px;
+}
+#bg-img-banner{
+    background-color: #eeeeec;
+    width: 350px;
+    height: 450px;
+}
+#bg-img-banner img{
+    background-color: #eeeeec;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+#section-main-1{
+    background-color: #f9f9f9;
+}
+#section-main-1 p{
+    margin-top: 45px;
+    font-size: 15px;
+    color: #686868;
+    font-family: "Lora", serif;;
+}
+#section-main-1 a{
+    display: block;
+    text-decoration: none;
+    width: 200px;
+    height: 50px;
+    border: 1px solid #d2985e;
+    text-align: center;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: #292929;
+    font-weight: 700;
+    margin-top: 40px;
+}
+#section-main-2{
+    background-color: #292929;
+    height: 60px;
+    font-size: 13px;
+}
+#section-main-2 #languague{
+    margin-top: 20px;
+}
+#section-main-2 #languague a{
+    text-decoration: none;
+    color: #fdfdfd;
+    font-weight: 500;
+}
+#section-main-2 #menu-checkout a{
+    color: #fdfdfd;
+}
+#section-main-2 #menu-checkout input{
+    width: 220px;
+    height: 40px;
+    border-radius: 0;
+}
+#section-main-2 #menu-checkout button{
+    width: 40px;
+    height: 40px;
+    border-radius: 0;
+    background-color: #d2985e;
+    color: #fdfdfd;
+}
+#section-main-2 #menu-checkout p{
+    width: 118px;
+    height: 40px;
+    font-weight: 600;
+    background: #fcfcfc;
+    line-height: 40px;
+    margin-left: 17px;
+    margin-bottom: 0 !important;
+}
+#menu-checkout p>i{
+    width: 40px;
+    height: 40px;
+    background-color: #d2985e;
+    color: #fdfdfd;
+    line-height: 40px;
+    text-align: center;
+
+}
+/* Section 3 */
+#section-main-3{
+
+}
+h2{
+    padding-top: 60px;
+    font-size: 30px;
+    color: #d3995f;
+    font-weight: 700;
+}
+#st2-dieu-huong a{
+    text-decoration: none;
+    color: #2a2a2a;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 40px 25px;
+
+}
+#st2-dieu-huong {
+    margin-bottom: 80px;
+}
+#st2-dieu-huong a:hover{
+    color: #d3995f;
+}
+#st2-product>div{
+    padding: 0 15px;
+    align-items: center;
+}
+.bg-gray{
+    background: #eeeeec;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.price {
+    color: #d3995f;
+    font-weight: 600;
+    line-height: 46px;
+}
+#st2-product h3 a{
+    text-decoration: none;
+    font-size: 15px;
+    color: #2a2a2a;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+/* section-4 */
+
+#section-main-4{
+    background: #f9f9f9;
+}
+#section-main-4>div>div>div>div>a{
+    display: block;
+    text-decoration: none;
+    width: 200px;
+    height: 50px;
+    border: 1px solid #d2985e;
+    text-align: center;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: #292929;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 80px;
+}
+#section-main-4 p{
+    margin-top: 45px;
+    font-size: 15px;
+}
+
+/* section-5 */
+
+#section-main-5{
+    background: #292929;
+}
+#section-main-5 h1 {
+    color: #ffffff;
+    margin-top: 30px;
+    padding-bottom: 105px;
+    font-size: 50px;
+    font-weight: 600;
+}
+#section-main-5 h2{
+    padding-top: 100px;
+    font-size: 30px;
+    color: #d3995f;
+    font-weight: 700;
+}
+
+/* section-6 */
+
+#section-main-6 h3 {
+    text-decoration: none;
+    font-size: 20px;
+    color: #2a2a2a;
+    text-transform: capitalize;
+    font-weight: 700;
+    height: 115px;
+    line-height: 115px;
+}
+#section-main-6 {
+    background: #f9f9f9;
+}
+#section-main-6 form {
+    padding-top: 35px;
+
+}
+#section-main-6 input {
+    border-radius: 0;
+    width: 100%;
+}
+#section-main-6 button {
+    border: 1px solid #d2985e;
+    border-radius: 0;
+    color: #ffffff;
+    background-color: #d2985e;
+    width: 100%;
+    font-weight: 500;
+    margin-top: 35px;
+}
+
+/* section 7 */
+
+#section-main-7 p {
+    margin-bottom: 65px;
+    margin-top: 40px;
+    font-size: 15px;
+}
+#season {
+    display: block;
+    text-decoration: none;
+    width: 108px;
+    height: 50px;
+    border: 1px solid #d2985e;
+    text-align: center;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: #292929;
+    font-weight: 700;
+    margin-top: 125px;
+    margin-left: 1px;
+}
+#section-main-7 #btn-21{
+    display: block;
+    text-decoration: none;
+    width: 200px;
+    height: 50px;
+    border: 1px solid #d2985e;
+    text-align: center;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: #292929;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 80px;
+}
+
+/* section 8 */
+
+#section-main-8 >div>div>img {
+    width: 100%;
+}
+#img-1 {
+    width: 150px;
+    height: 40px;
+    margin-bottom: 40px;
+}
+#section-main-8 h3 {
+    text-decoration: none;
+    font-size: 20px;
+    color: #2a2a2a;
+    text-transform: capitalize;
+    font-weight: 700;
+    height: 90px;
+    line-height: 90px;
+}
+#section-main-8 a{
+    display: block;
+    text-decoration: none;
+    width: 200px;
+    height: 50px;
+    border: 1px solid #d2985e;
+    text-align: center;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: #292929;
+    font-weight: 700;
+    margin-top: 40px;
+}
+
+#section-footer-1{
+    height: 350px;
+    background-color: #292929;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 50px;
+}
+#section-footer-1 a{
+    text-decoration: none;
+    color: #d3995f;
+}

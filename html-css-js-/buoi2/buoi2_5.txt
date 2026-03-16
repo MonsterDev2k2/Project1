@@ -1,0 +1,16 @@
+<?php
+// Viết ứng dụng tính pt bậc 1:  Ax + B = 0
+echo "Nhập vào giá trị A: ";
+$a = (int)fgets(STDIN);
+echo "Nhập vào giá trị B: ";
+$b = (int)fgets(STDIN);
+if ($a == 0 && $b == 0) {
+    echo "Phương trình có vô số nghiệm!\n";
+}
+else if ($a == 0 && $b != 0) {
+    echo "Phương trình vô nghiệm!\n";
+}
+else {
+    echo "Phương trình có 1 nghiệm x = " . (-$b/$a);
+}
+?>
